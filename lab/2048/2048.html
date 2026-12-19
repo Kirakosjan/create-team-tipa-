@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#060814">
+  <title>2048 NEON</title>
+  <link rel="stylesheet" href="2048.css">
+</head>
+<body>
+  <main class="game">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">N</span>
+        <div>
+          <p class="eyebrow">NEON ARCADE</p>
+          <h1>2048 <span>NEON</span></h1>
+        </div>
+      </div>
+      <button id="restart" class="restart-btn">↻ NEW GAME</button>
+    </header>
+
+    <section class="dashboard">
+      <div class="stat-card">
+        <span>SCORE</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="stat-card best-card">
+        <span>BEST</span>
+        <strong id="best">0</strong>
+      </div>
+    </section>
+
+<div class="game-navigation">
+  <button id="backToMenu" class="nav-button">
+    ← Menu
+  </button>
+
+  <button id="restartGame" class="nav-button">
+    ↻ Retry
+  </button>
+</div>
+
+    <section class="game-panel">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">PUZZLE SYSTEM</p>
+          <h2>Merge the numbers</h2>
+        </div>
+        <div class="level-tag">GRID 4×4</div>
+      </div>
+
+      <div id="board" class="board"
+           role="grid" aria-label="Игровое поле 2048"></div>
+
+      <div id="message" class="message" role="status"
+           aria-live="polite">
+        SYSTEM READY — LET'S PLAY
+      </div>
+    </section>
+
+    <section class="instructions">
+      <h3>HOW TO PLAY</h3>
+      <p>Объединяй одинаковые числа, чтобы получить плитку 2048.</p>
+      <div class="controls">
+        <span>↑</span>
+        <div class="control-row">
+          <span>←</span><span>↓</span><span>→</span>
+        </div>
+        <span class="controls-label">ИЛИ WASD</span>
+      </div>
+    </section>
+
+    <footer>NEON ARCADE <span>///</span> BUILD 001</footer>
+  </main>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="modal">
+      <p class="eyebrow">SYSTEM NOTIFICATION</p>
+      <h2 id="overlay-title">2048 REACHED</h2>
+      <p id="overlay-text">Отличная работа!</p>
+      <div class="modal-actions">
+        <button id="continue-btn" class="secondary-btn">
+          CONTINUE
+        </button>
+        <button id="play-again" class="restart-btn">
+          PLAY AGAIN
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="2048.js"></script>
+</body>
+</html>

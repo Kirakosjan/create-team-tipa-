@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON SNAKE</title>
+  <link rel="stylesheet" href="snake.css">
+  <script src="snake.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="top">
+      <a class="back" href="../menu/menu.html">← МЕНЮ</a>
+      <div class="brand">NEON <span>SNAKE</span></div>
+    </header>
+
+    <section class="stats">
+      <div class="stat">
+        <span>СЧЁТ</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="stat">
+        <span>РЕКОРД</span>
+        <strong id="best">0</strong>
+      </div>
+    </section>
+
+    <div class="board-wrap">
+      <canvas id="board" width="480" height="480"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">NEON SNAKE</h2>
+        <p id="overlay-text">Собирай еду и не врезайся!</p>
+        <button id="start">▶ ИГРАТЬ</button>
+      </div>
+    </div>
+
+    <p class="hint">УПРАВЛЕНИЕ: WASD ИЛИ СТРЕЛКИ</p>
+
+    <div class="mobile-controls">
+      <button data-dir="up">▲</button>
+      <div>
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
