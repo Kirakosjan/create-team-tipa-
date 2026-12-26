@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON MEMORY</title>
+  <link rel="stylesheet" href="memory.css">
+  <script src="memory.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="top">
+      <a class="nav-button" href="../menu/menu.html">← МЕНЮ</a>
+      <h1>NEON <span>MEMORY</span></h1>
+      <button class="nav-button" id="restart">↻ RETRY</button>
+    </header>
+
+    <p class="subtitle">НАЙДИ ВСЕ ОДИНАКОВЫЕ ПАРЫ</p>
+
+    <section class="stats">
+      <div class="stat">
+        <span>ХОДЫ</span>
+        <strong id="moves">0</strong>
+      </div>
+      <div class="stat">
+        <span>ВРЕМЯ</span>
+        <strong id="time">00:00</strong>
+      </div>
+      <div class="stat">
+        <span>РЕКОРД</span>
+        <strong id="best">—</strong>
+      </div>
+    </section>
+
+    <section id="board" class="board"></section>
+
+    <div id="overlay" class="overlay">
+      <h2 id="overlay-title">READY?</h2>
+      <p id="overlay-text">Найди 8 пар карт.</p>
+      <button id="start" class="start-button">▶ ИГРАТЬ</button>
+    </div>
+
+    <p class="hint">ВЫБЕРИ ДВЕ КАРТЫ И НАЙДИ СОВПАДЕНИЕ</p>
+  </main>
+</body>
+</html>
